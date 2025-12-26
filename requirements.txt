@@ -1,0 +1,7 @@
+streamlit
+langchain_groq
+pymupdf 
+python-dotenv
+apify-client
+groq
+mcp[cli]

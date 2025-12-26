@@ -1,0 +1,15 @@
+[project]
+name = "ai-job"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "apify-client>=2.0.0",
+    "groq>=0.31.1",
+    "langchain-groq>=0.3.7",
+    "mcp[cli]>=1.22.0",
+    "pymupdf>=1.26.4",
+    "python-dotenv>=1.1.1",
+    "streamlit>=1.49.1",
+]
